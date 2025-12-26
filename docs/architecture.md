@@ -33,7 +33,7 @@ This system is a lightweight batch orchestration platform designed to define, sc
 ## Component interactions
 The Orchestrator coordinates the execution of all batch tasks. It reads the declarative configuration and determines which tasks should run, in which order, and with which dependencies. Tasks are dispatched to Workers, which execute them in isolation and report execution results back to the Runtime. The Runtime records task states and outcomes. Observability components collect logs and metrics throughout the execution lifecycle, providing visibility into the system’s operation. External triggers, such as CI pipelines or scheduled events, initiate the workflow.
 
-![alt text](images/dotdiagram.png)
+![alt text](Images/dotdiagram.png)
 
 ## Failure model / error handling
 - **Types of failures**: worker crashes, configuration errors, communication failures, runtime persistence errors
