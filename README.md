@@ -50,11 +50,18 @@ As a result, a user interface does not provide functional value and would introd
 ## Repository structure
 The repository is organized by responsibility rather than by technical layer or framework. Each directory represents a logical component of the system and is designed to remain loosely coupled to facilitate maintenance, testing and future evolution.
 
-* <ins>orchestrator:</ins> Core orchestration logic, including task scheduling, dependency resolution and execution flow control.
-* <ins>workers:</ins> Stateless execution components responsible for running individual tasks in isolation.
-* <ins>config:</ins> Declarative definitions of batch tasks, execution rules and pipelines.
-* <ins>runtime:</ins> Handling of execution state, events and metadata generated during task runs.
-* <ins>observability:</ins> Logging, metrics and trace collection to support monitoring and debugging.
-* <ins>scripts:</ins> Operational scripts used for system lifecycle management and automation.
-* <ins>docs:</ins> Architectural and operational documentation.
-* <ins>ci:</ins> Continuous integration pipeline definitions and validation workflows.
+- **orchestrator**: Core orchestration logic, including task scheduling, dependency resolution, and execution flow control.
+- **workers**: Stateless execution components responsible for running individual tasks in isolation.
+- **config**: Declarative definitions of batch tasks, execution rules, and pipelines.
+- **runtime**: Handling of execution state, events, and metadata generated during task runs.
+- **observability**: Logging, metrics, and trace collection to support monitoring and debugging.
+- **scripts**: Operational scripts used for system lifecycle management and automation.
+- **docs**: Architectural and operational documentation, including design decisions and use cases.
+- **ci**: Continuous integration pipeline definitions, validation workflows, and optional helper scripts.
+- **tests**: Unit and integration tests to validate core components, configuration, and error handling.
+- **examples**: Sample configuration files and batch tasks to demonstrate usage patterns.
+- **LICENSE**: Repository license information.
+- **README.md**: High-level overview and guide to the repository structure and contents.
+
+## Detailed architecture
+For full technical details including component interactions, failure handling, observability, and configuration lifecycle, see [docs/architecture.md](docs/architecture.md).
