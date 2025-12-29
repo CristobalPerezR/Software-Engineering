@@ -1,0 +1,29 @@
+tasks:
+  - name: "A"
+    duration: 2
+    retries: 1
+
+  - name: "B"
+    duration: 1
+    retries: 1
+
+  - name: "C"
+    duration: 2
+    depends_on: ["A", "B"]
+    retries: 1
+
+  - name: "F"
+    duration: 1
+    # Execute if C does not executed
+    fallback_for: "C"
+    retries: 1
+
+  - name: "D"
+    duration: 1
+    depends_on_any: ["C", "F"]
+    retries: 1
+
+  - name: "G"
+    duration: 1
+    depends_on: ["D"]
+    retries: 1
