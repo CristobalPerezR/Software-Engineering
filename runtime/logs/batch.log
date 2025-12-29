@@ -1,0 +1,10 @@
+2025-12-29 19:59:32,202 | INFO | Task tarted: A
+2025-12-29 19:59:33,203 | INFO | Task success: A | duration=1.00s
+2025-12-29 19:59:33,231 | INFO | Task tarted: B
+2025-12-29 19:59:34,242 | ERROR | Task failed: B | error=Sample Error
+2025-12-29 19:59:34,292 | INFO | Task tarted: F
+2025-12-29 19:59:35,293 | INFO | Task success: F | duration=1.00s
+2025-12-29 19:59:35,330 | INFO | Task tarted: D
+2025-12-29 19:59:36,331 | INFO | Task success: D | duration=1.00s
+2025-12-29 19:59:36,382 | INFO | Task tarted: G
+2025-12-29 19:59:37,420 | ERROR | Task failed: G | error=Sample Error

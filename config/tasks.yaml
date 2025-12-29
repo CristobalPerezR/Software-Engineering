@@ -1,29 +1,35 @@
 tasks:
   - name: "A"
-    duration: 2
     retries: 1
+    description: "Extract Data from DB A"
+    script: "script_1"
 
   - name: "B"
-    duration: 1
     retries: 1
+    description: "Extract Data from DB B"
+    script: "script_2"
 
   - name: "C"
-    duration: 2
     depends_on: ["A", "B"]
     retries: 1
+    description: "Merge data from A and B"
+    script: "script_3"
 
   - name: "F"
-    duration: 1
     # Execute if C does not executed
     fallback_for: "C"
     retries: 1
+    description: "Use Snapshot"
+    script: "script_4"
 
   - name: "D"
-    duration: 1
     depends_on_any: ["C", "F"]
     retries: 1
+    description: "Linear Transformations"
+    script: "script_5"
 
   - name: "G"
-    duration: 1
     depends_on: ["D"]
     retries: 1
+    description: "reporting"
+    script: "script_6"

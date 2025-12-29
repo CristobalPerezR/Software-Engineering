@@ -1,0 +1,88 @@
+[
+  {
+    "event_type": "Starting Batch System Process",
+    "task": "SYSTEM",
+    "timestamp": "2025-12-29T22:59:32.192468+00:00",
+    "metadata": {}
+  },
+  {
+    "event_type": "TaskStarted",
+    "task": "A",
+    "timestamp": "2025-12-29T22:59:32.193469+00:00",
+    "metadata": {}
+  },
+  {
+    "event_type": "TaskCompleted",
+    "task": "A",
+    "timestamp": "2025-12-29T22:59:33.203238+00:00",
+    "metadata": {}
+  },
+  {
+    "event_type": "TaskStarted",
+    "task": "B",
+    "timestamp": "2025-12-29T22:59:33.218163+00:00",
+    "metadata": {}
+  },
+  {
+    "event_type": "TaskFailed",
+    "task": "B",
+    "timestamp": "2025-12-29T22:59:34.232118+00:00",
+    "metadata": {
+      "error": "Sample Error"
+    }
+  },
+  {
+    "event_type": "TaskSkipped",
+    "task": "C",
+    "timestamp": "2025-12-29T22:59:34.245138+00:00",
+    "metadata": {
+      "causes": [
+        "B"
+      ]
+    }
+  },
+  {
+    "event_type": "TaskStarted",
+    "task": "F",
+    "timestamp": "2025-12-29T22:59:34.272256+00:00",
+    "metadata": {}
+  },
+  {
+    "event_type": "TaskCompleted",
+    "task": "F",
+    "timestamp": "2025-12-29T22:59:35.293710+00:00",
+    "metadata": {}
+  },
+  {
+    "event_type": "TaskStarted",
+    "task": "D",
+    "timestamp": "2025-12-29T22:59:35.318634+00:00",
+    "metadata": {}
+  },
+  {
+    "event_type": "TaskCompleted",
+    "task": "D",
+    "timestamp": "2025-12-29T22:59:36.331501+00:00",
+    "metadata": {}
+  },
+  {
+    "event_type": "TaskStarted",
+    "task": "G",
+    "timestamp": "2025-12-29T22:59:36.370635+00:00",
+    "metadata": {}
+  },
+  {
+    "event_type": "TaskFailed",
+    "task": "G",
+    "timestamp": "2025-12-29T22:59:37.384040+00:00",
+    "metadata": {
+      "error": "Sample Error"
+    }
+  },
+  {
+    "event_type": "Finished Batch System Process",
+    "task": "SYSTEM",
+    "timestamp": "2025-12-29T22:59:37.438995+00:00",
+    "metadata": {}
+  }
+]

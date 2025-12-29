@@ -1,11 +1,12 @@
 import json
 import os
-import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
-today = datetime.datetime.today()
+today = datetime.now(timezone.utc).isoformat(timespec="seconds").split("+")[0]
+today_formated = str(today).replace(":","-")
 
-RUNTIME_FILE = f"runtime/results {str(today).replace(":", "_").replace(".", "_")}.json"
+RUNTIME_FILE = f"runtime/results/run_{today_formated}.json"
 
 def save_result(task_name, result):
     if os.path.exists(RUNTIME_FILE):
@@ -24,3 +25,6 @@ def load_results():
             return json.load(f)
     else:
         return {}
+    
+def get_today():
+    return today_formated

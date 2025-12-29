@@ -2,11 +2,10 @@ import time
 import random
 
 def run_task(task):
-    print(f"Worker: executing {task['name']}")
-    time.sleep(task.get("duration", 1))  # simula trabajo
+    time.sleep(task.get("duration", 1))
     
     failure = random.random()
-    if failure < 0.9:
+    if failure < 0.5:
         return "success"
     else:
-        return "failed"
+        raise Exception("Sample Error")
